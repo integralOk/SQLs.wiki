@@ -1,1 +1,1 @@
-Side bar
+[Работа с объектами](https://github.com/integralOk/SQLs/wiki/Работа-с-объектами)
